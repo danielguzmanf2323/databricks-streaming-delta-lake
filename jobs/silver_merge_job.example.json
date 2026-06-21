@@ -1,0 +1,30 @@
+{
+  "name": "Semana 06 - Silver MERGE Job - Daniel Guzman",
+  "format": "MULTI_TASK",
+  "description": "Job de ejemplo para ejecutar la capa Silver con MERGE y deduplicación sobre Bronze streaming.",
+  "tasks": [
+    {
+      "task_key": "silver_batch_01_reset",
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/<user>/databricks-streaming-delta-lake/notebooks/silver_merge_job_daniel_guzman",
+        "base_parameters": {
+          "job_step": "batch_01_reset"
+        }
+      }
+    },
+    {
+      "task_key": "silver_batch_02_merge",
+      "depends_on": [
+        {
+          "task_key": "silver_batch_01_reset"
+        }
+      ],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/<user>/databricks-streaming-delta-lake/notebooks/silver_merge_job_daniel_guzman",
+        "base_parameters": {
+          "job_step": "batch_02_merge"
+        }
+      }
+    }
+  ]
+}

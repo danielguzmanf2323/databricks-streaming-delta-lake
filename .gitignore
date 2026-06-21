@@ -1,0 +1,25 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Databricks local artifacts
+.databricks/
+.bundle/
+
+# Secrets and environment files
+.env
+.env.*
+*.secret
+*.token
+*.key
+
+# Logs / temporary outputs
+*.log
+tmp/
+temp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
