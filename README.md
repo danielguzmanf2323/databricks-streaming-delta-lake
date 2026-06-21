@@ -1,6 +1,6 @@
 # Databricks Structured Streaming + Delta Lake Pipeline
 
-Proyecto de Semana 06 enfocado en un pipeline de streaming end-to-end sobre Databricks y Delta Lake. El objetivo fue simular la llegada continua de transacciones financieras, mantener un estado actualizado en Silver mediante `MERGE INTO` y alimentar una tabla Gold optimizada para consultas de fraude.
+Proyecto enfocado en un pipeline de streaming end-to-end sobre Databricks y Delta Lake. El objetivo fue simular la llegada continua de transacciones financieras, mantener un estado actualizado en Silver mediante `MERGE INTO` y alimentar una tabla Gold optimizada para consultas de fraude.
 
 ## Objetivo
 
